@@ -1174,8 +1174,8 @@
                 "id": 462597790,
                 "language": "Rust",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T22:15:43Z",
-                "open_issues": 606,
+                "last_commit": "2026-11-29T18:10:25Z",
+                "open_issues": 608,
                 "owner": "aptos-labs",
                 "repo": "aptos-core",
                 "stars": 6440,
@@ -1422,7 +1422,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:31:35.113Z",
+    "last_updated": "2026-11-29T22:45:36.631Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎 Awesome lists about Substreams",
